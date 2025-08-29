@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloneGenerator", "CloneGenerator\CloneGenerator.csproj", "{0CEB5CC7-F66A-4E17-8EB2-33A8CA229415}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleTest", "ConsoleTest\ConsoleTest.csproj", "{7CE71571-2AB5-427F-9861-708AAE54BDDB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0CEB5CC7-F66A-4E17-8EB2-33A8CA229415}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CEB5CC7-F66A-4E17-8EB2-33A8CA229415}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CEB5CC7-F66A-4E17-8EB2-33A8CA229415}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CEB5CC7-F66A-4E17-8EB2-33A8CA229415}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7CE71571-2AB5-427F-9861-708AAE54BDDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CE71571-2AB5-427F-9861-708AAE54BDDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CE71571-2AB5-427F-9861-708AAE54BDDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CE71571-2AB5-427F-9861-708AAE54BDDB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {20B18F87-A452-497F-95BA-C53B15E0796B}
+	EndGlobalSection
+EndGlobal
